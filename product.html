@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KICKZONE - Nike</title>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Prompt', sans-serif;
+      margin: 0;
+      background: #fff;
+      color: #111;
+    }
+
+    /* Navbar */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 40px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 20px;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #111;
+      margin: 0 10px;
+      font-size: 15px;
+    }
+
+    nav a.active {
+      border-bottom: 2px solid #111;
+      padding-bottom: 2px;
+    }
+
+    .right-menu a {
+      font-size: 13px;
+      color: #555;
+      margin-left: 10px;
+      text-decoration: none;
+    }
+
+    /* Layout */
+    .container {
+      display: flex;
+      padding: 30px 40px;
+      gap: 30px;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 180px;
+      border-right: 1px solid #ddd;
+      padding-right: 20px;
+    }
+
+    .sidebar h2 {
+      font-size: 24px;
+      margin-bottom: 20px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: #111;
+      text-decoration: none;
+      font-size: 15px;
+      margin: 10px 0;
+    }
+
+    .sidebar a:hover {
+      font-weight: 500;
+    }
+
+    /* Product grid */
+    .products {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 30px;
+    }
+
+    .product {
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 20px;
+    }
+
+    .product img {
+      width: 100%;
+      height: 180px;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+
+    .product h3 {
+      font-size: 15px;
+      margin: 5px 0;
+      font-weight: 600;
+    }
+
+    .product p {
+      margin: 3px 0;
+      font-size: 13px;
+      color: #555;
+    }
+
+    .price {
+      font-weight: 500;
+      color: #000;
+      font-size: 14px;
+    }
+
+    @media (max-width: 800px) {
+      .container {
+        flex-direction: column;
+      }
+      .sidebar {
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+        padding-bottom: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">KICKZONE</div>
+    <nav>
+      <a href="#" class="active">ใหม่และโดดเด่น</a>
+      <a href="#">ผู้ชาย</a>
+      <a href="#">ผู้หญิง</a>
+      <a href="#">ลดราคา</a>
+      <a href="#">เลือกรุ่น</a>
+    </nav>
+    <div class="right-menu">
+      <a href="#">ค้นหาร้าน</a> |
+      <a href="#">ความช่วยเหลือ</a> |
+      <a href="#">เข้าร่วมกับเรา</a> |
+      <a href="#">ลงชื่อเข้าใช้</a>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="sidebar">
+      <h2>Nike</h2>
+      <a href="#">Nike</a>
+      <a href="#">Converse</a>
+      <a href="#">New balance</a>
+      <a href="#">Adidas</a>
+      <a href="#">Onitsuka Tiger</a>
+      <a href="#">Keds</a>
+      <a href="#">อื่น ๆ</a>
+    </div>
+
+    <div class="products">
+      <div class="product">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/ec6abd43-bd27-4669-8eba-524878a22628/KILLSHOT+2+PRM.png"  alt="Nike Killshot 2 Premium">
+        <h3>Nike Killshot 2 Premium</h3>
+        <p>รองเท้าผู้ชาย</p>
+        <p class="price">฿4,100</p>
+      </div>
+
+      <div class="product">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/c78bfb8b-28ac-4ca4-81dd-4603c6569d15/NIKE+SHOX+RIDE+2+PRM.png" alt="Nike Shox Ride 2 Premium">
+        <h3>Nike Shox Ride 2 Premium</h3>
+        <p>รองเท้าผู้ชาย</p>
+        <p class="price">฿3,290</p>
+      </div>
+
+      <div class="product">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/0832702e-1e41-4983-8636-240a5a1542e2/W+NIKE+ZOOM+VOMERO+5.png" alt="Nike P-6000 Suede">
+        <h3>Nike P-6000 Suede</h3>
+        <p>รองเท้าผู้ชาย</p>
+        <p class="price">฿4,300</p>
+      </div>
+
+      <div class="product">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/f8bc90d0-ca7f-43b1-9644-f75cd4d8f243/W+NIKE+DUNK+LOW.png " alt="Air Jordan 1 Low">
+        <h3>Nike Dunk Low Women's Artist Collection</h3>
+        <p>รองเท้าผู้หญิง</p>
+        <p class="price">฿6,600</p>
+      </div>
+
+      <div class="product">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/b3a3e958-f025-4822-b085-fb1d072dfa09/AIR+MAX+TL+2.5.png" alt="Nike Dunk Low">
+        <h3>Nike Air Max TL 2.5</h3>
+        <p>รองเท้าผู้ชาย</p>
+        <p class="price">฿6,600</p>
+      </div>
+
+      <div class="product">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/tjkr8ecmktw7qooy9d0h/NIKE+SHOX+TL.png" alt="Nike Dunk Low">
+        <h3>Nike Shox TL</h3>
+        <p>รองเท้าผู้ชาย</p>
+        <p class="price">฿6,300</p>
+      </div>
+
+      <div class="product">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/350e7f3a-979a-402b-9396-a8a998dd76ab/AIR+FORCE+1+%2707.png" alt="Nike Dunk Low">
+        <h3>Nike Air Force 1 '07</h3>
+        <p>รองเท้าผู้ชาย</p>
+        <p class="price">฿3,700</p>
+      </div>
+
+      <div class="product">
+        <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/f094af40-f82f-4fb9-a246-e031bf6fc411/WMNS+AIR+FORCE+1+%2707.png" alt="Nike Air Force 1 Sage Low">
+        <h3>Nike Air Force 1 Sage Low</h3>
+        <p>รองเท้าผู้หญิง</p>
+        <p class="price">฿1,840</p>
+
+        
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
