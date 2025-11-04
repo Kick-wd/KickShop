@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KICKZONE - เข้าร่วมกับเรา</title>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Prompt', sans-serif;
+      background-color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: #111;
+    }
+
+    .login-container {
+      width: 350px;
+      text-align: left;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 20px;
+      letter-spacing: 1px;
+      margin-bottom: 30px;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #aaa;
+      border-radius: 4px;
+      font-size: 15px;
+      margin-bottom: 18px;
+      box-sizing: border-box;
+    }
+
+    .forgot {
+      display: block;
+      text-align: right;
+      font-size: 13px;
+      color: #444;
+      margin-bottom: 25px;
+      text-decoration: none;
+    }
+
+    .forgot:hover {
+      text-decoration: underline;
+    }
+
+    button {
+      width: 100%;
+      background-color: #111;
+      color: #fff;
+      padding: 12px;
+      border: none;
+      border-radius: 25px;
+      font-size: 15px;
+      cursor: pointer;
+      font-weight: 500;
+    }
+
+    button:hover {
+      background-color: #000;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <div class="logo">KICKZONE</div>
+
+    <form>
+      <label>ป้อนอีเมลของคุณเพื่อมาร่วมกับเราหรือลงชื่อเข้าใช้</label>
+      <input type="email" placeholder="ป้อนอีเมล" required>
+
+      <label>รหัสผ่านของคุณคืออะไร</label>
+      <input type="password" placeholder="ป้อนรหัส" required>
+
+      <a href="#" class="forgot">ลืมรหัสผ่าน ?</a>
+      <button type="submit">ดำเนินการต่อ</button>
+    </form>
+  </div>
+</body>
+</html>
